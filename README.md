@@ -131,6 +131,7 @@ Planned improvements:
 - Simulate controlled suspicious authentication activity
 - Expand monitoring to additional Linux security events
 - Document investigation case studies
+- Expand investigation case studies
 
 ## Disclaimer
 
