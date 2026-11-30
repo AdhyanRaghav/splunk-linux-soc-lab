@@ -42,7 +42,7 @@ The SPL detection uses:
 ## 6. Investigation Evidence
 
 See:
-- `../screenshots/ssh-threat-dashboard.png`
+- `screenshots/SSH Detection/Screenshot_20261201_031830.png`
 - `../screenshots/ssh-detection-search.png`
 
 ## 7. Limitations
