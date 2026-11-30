@@ -43,7 +43,7 @@ The SPL detection uses:
 
 See:
 - `screenshots/SSH Detection/Screenshot_20261201_031830.png`
-- `../screenshots/ssh-detection-search.png`
+- `screenshots/SSH Detection/Raw_logs.png`
 
 ## 7. Limitations
 
